@@ -22,6 +22,7 @@ namespace projeto_listas_agenda
             this._mes = mes;
             this._ano = ano;
         }
+        public Data() { }
         public void setData(int dia, int mes, int ano)
         {
             this._dia = dia;
